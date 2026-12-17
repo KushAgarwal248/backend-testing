@@ -26,7 +26,7 @@ class LibraryManagement {
             this.issuedBooks[studentName].push(bookName);
             console.log(`${bookName} assigned to ${studentName}`);
         } else {
-            console.log("Not available");
+            console.log("Not availablewed");
         }
     }
 
